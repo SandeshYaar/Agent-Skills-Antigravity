@@ -1,0 +1,35 @@
+Agent Skills
+Copyright (c) 2025 Addy Osmani
+
+Licensed under the MIT License (see LICENSE).
+
+This repository ("agent-skills-antigravity") is an independent, non-official
+Google Antigravity plugin packaging based on:
+
+  Project:  Agent Skills (v0.6.22)
+  Author:   Addy Osmani (https://github.com/addyosmani)
+  Source:   https://github.com/addyosmani/agent-skills
+  Commit:   abeb209c43eb9fff62ab078d48c16d8d11d6257c (2026-12-29)
+  Website:  https://skills.addy.ie
+  License:  MIT License
+
+Summary of changes / additions in this package:
+- Copied verbatim from upstream: LICENSE, skills/ (all 26 skills and all
+  supporting files), references/ (all 8 checklists), docs/upstream-*.md, and
+  docs/legacy-commands/*.toml (reference copies of legacy TOML wrappers).
+- Adapted for native Google Antigravity subagents:
+  - agents/*.md (all 5 persona bodies kept verbatim; added Antigravity
+    frontmatter: subagent: true, mainAgent: false, tools: [...]).
+- Added for native Antigravity plugin packaging & attribution:
+  - plugin.json, assets/logo.svg, rules/AGENTS.md
+  - scripts/install.mjs, scripts/install.ps1, scripts/install.sh
+  - README.md, CREDITS.md, NOTICE, .gitignore
+
+--- GOOD-FAITH COMMUNITY NOTICE & CONTACT ---
+This free adaptation (Agent-Skills-Antigravity) is shared solely to help people use
+addyosmani/agent-skills (https://github.com/addyosmani/agent-skills) inside Google Antigravity —
+never to harm, impersonate, or take credit away from the original creators.
+All original credit belongs to: Addy Osmani (@addyosmani).
+For any issue, attribution correction, or removal request, contact:
+  29.sandesh.work@gmail.com
+--- END GOOD-FAITH NOTICE ---

@@ -1,0 +1,21 @@
+{
+  "name": "agent-skills-antigravity",
+  "displayName": "Addy's Agent Skills for Antigravity",
+  "version": "0.6.22",
+  "description": "All 26 production-grade engineering skills, 5 specialized subagent personas, and 8 reference checklists from addyosmani/agent-skills v0.6.22 (MIT, by Addy Osmani), packaged natively for Google Antigravity.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Write a spec using spec-driven-development before we implement this feature",
+    "Break this task into atomic slices using planning-and-task-breakdown",
+    "Run a five-axis code review on my changes with code-review-and-quality"
+  ],
+  "author": {
+    "name": "Addy Osmani — Antigravity plugin packaging",
+    "url": "https://github.com/addyosmani/agent-skills"
+  },
+  "homepage": "https://skills.addy.ie",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/addyosmani/agent-skills"
+  }
+}
